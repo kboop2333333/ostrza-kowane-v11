@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "fake_ostrzenie",
+  "version": "1.0",
+  "name": "Fake Ostrzenie (tylko wizualne)",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.fake.FakeOstrzenie"] },
+  "depends": { "minecraft": "1.21.4", "fabricloader": ">=0.16.0", "fabric-api": "*" }
+}
